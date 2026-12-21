@@ -1,5 +1,5 @@
 # Django and core dependencies
-Django>=5.2.0,<6.0.0
+Django>=5.2.20,<6.0.0
 django-tenants>=3.9.0
 django-tenant-users>=2.2.0
 django-filter>=24.3
@@ -21,7 +21,7 @@ django-storages==1.14.4
 boto3==1.35.67
 
 # Image processing
-Pillow==12.3.0
+Pillow==13.0.0
 django-resized==1.0.3
 python-magic==0.4.27
 
